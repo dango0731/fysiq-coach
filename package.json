@@ -1,0 +1,15 @@
+{
+  "name": "fysiq-coach",
+  "version": "1.0.0",
+  "private": true,
+  "description": "筋トレ・マラソン練習・食事・資格勉強を1つのダッシュボードで管理し、AIコーチが今日やることを提案する個人用フィットネス&ライフログWebアプリ(ビルド不要・バニラJS)",
+  "scripts": {
+    "start": "npx serve . -l 5500",
+    "test": "node tests/smoke.test.js"
+  },
+  "devDependencies": {
+    "jsdom": "^24.0.0",
+    "serve": "^14.2.1"
+  },
+  "license": "UNLICENSED"
+}
