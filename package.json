@@ -11,5 +11,5 @@
     "jsdom": "^24.0.0",
     "serve": "^14.2.1"
   },
-  "license": "UNLICENSED"
+  "license": "MIT"
 }
